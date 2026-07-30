@@ -97,6 +97,7 @@ class WpComposerAutomator implements PluginInterface, EventSubscriberInterface
         }
 
         $this->generatePluginActivation($event, $wpContentPath);
+        EnvConfigScaffolder::scaffold($event, $wpContentPath);
     }
 
     /**
